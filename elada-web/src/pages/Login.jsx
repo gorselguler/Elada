@@ -28,7 +28,7 @@ function Login() {
         email: email.trim(),
         password,
       });
-      navigate('/');
+      navigate('/dashboard');
     } catch (err) {
       setErrorMessage(err.message || 'Invalid credentials. Please check your email and password.');
     } finally {
