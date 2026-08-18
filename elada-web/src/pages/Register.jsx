@@ -42,9 +42,9 @@ function Register() {
         password,
         fullName: fullName.trim(),
       });
-      setSuccessMessage('Account created successfully! Redirecting to home...');
+      setSuccessMessage('Account created successfully! Redirecting to setup...');
       setTimeout(() => {
-        navigate('/');
+        navigate('/setup-profile');
       }, 1500);
     } catch (err) {
       setErrorMessage(err.message || 'Failed to create an account. Please try again.');
